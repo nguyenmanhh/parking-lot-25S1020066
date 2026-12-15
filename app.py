@@ -44,6 +44,28 @@ def xem_bai_xe():
 
     return cho_con_trong
 def lay_xe(bien_so, gio_ra):
- pass
+
+    for xe in bai_xe:
+
+        if xe["bien_so"] == bien_so:
+
+            gio_vao = xe["gio_vao"]
+
+            if not isinstance(gio_ra, int) or not 0 <= gio_ra <= 23:
+                return -1
+
+            if gio_ra < gio_vao:
+                return -1
+            so_gio = gio_ra - gio_vao
+
+            gio_them = max(0, so_gio - 2)
+
+            tien = GIA_CO_BAN[xe["loai"]] + gio_them * PHI_MOI_GIO
+
+            bai_xe.remove(xe)
+
+            return tien
+
+    return -1
 if __name__ == "__main__":
  print("Quản lý nhà gửi xe")
