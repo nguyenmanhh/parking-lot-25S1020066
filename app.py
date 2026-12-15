@@ -38,6 +38,11 @@ def xem_bai_xe():
         print("Loai xe:", xe["loai"])
         print("Gio vao:", xe["gio_vao"])
         print("-------------------")
+    cho_con_trong = SUC_CHUA - len(bai_xe)
+
+    print("So cho con trong:", cho_con_trong)
+
+    return cho_con_trong
 def lay_xe(bien_so, gio_ra):
  pass
 if __name__ == "__main__":
