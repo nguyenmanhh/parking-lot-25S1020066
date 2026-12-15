@@ -34,6 +34,17 @@ def gui_xe(bien_so, loai, gio_vao):
 def xem_bai_xe():
  pass
 def lay_xe(bien_so, gio_ra):
- pass
+
+    for xe in bai_xe:
+
+        if xe["bien_so"] == bien_so:
+
+            gio_vao = xe["gio_vao"]
+
+            if not isinstance(gio_ra, int) or not 0 <= gio_ra <= 23:
+                return -1
+
+            if gio_ra < gio_vao:
+                return -1
 if __name__ == "__main__":
  print("Quản lý nhà gửi xe")
