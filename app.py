@@ -32,7 +32,12 @@ def gui_xe(bien_so, loai, gio_vao):
 
     return True
 def xem_bai_xe():
- pass
+
+    for xe in bai_xe:
+        print("Bien so:", xe["bien_so"])
+        print("Loai xe:", xe["loai"])
+        print("Gio vao:", xe["gio_vao"])
+        print("-------------------")
 def lay_xe(bien_so, gio_ra):
  pass
 if __name__ == "__main__":
