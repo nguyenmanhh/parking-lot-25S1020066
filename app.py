@@ -16,7 +16,8 @@ def gui_xe(bien_so, loai, gio_vao):
     # Kiem tra loai xe hop le
     if loai not in GIA_CO_BAN:
         return False
-        # Kiem tra gio vao
+    
+    # Kiem tra gio vao
     if not isinstance(gio_vao, int) or not 0 <= gio_vao <= 23:
         return False
 
